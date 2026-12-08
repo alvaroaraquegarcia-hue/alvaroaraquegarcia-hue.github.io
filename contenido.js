@@ -9,6 +9,13 @@ window.CONTENIDO = {
   /* Novedades: lo más reciente primero */
   novedades: [
     {
+      fecha: '2026-12-07',
+      titulo: 'Curso en video: Parte 6 de 8, Conductos y pérdidas de presión',
+      texto: 'Nueva parte del curso Control de Sustancias Peligrosas: velocidad de transporte, presión de velocidad, pérdidas por fricción en los conductos y pérdidas en accesorios.',
+      enlace: '#presentaciones',
+      textoEnlace: 'Ver el video'
+    },
+    {
       fecha: '2026-11-30',
       titulo: 'Curso en video: Parte 5 de 8, Ventilación local exhaustiva – campanas',
       texto: 'Nueva parte del curso Control de Sustancias Peligrosas: tipos de campanas, velocidad de captura, ubicación de la campana, cerramientos y pérdidas en la entrada.',
@@ -94,6 +101,7 @@ window.CONTENIDO = {
     { fecha: '2026-11-17', titulo: 'Control de Sustancias Peligrosas · Parte 3 de 8: Fundamentos del aire y la ventilación', youtube: 'D6mqWYppnOs', descripcion: 'Composición y densidad del aire, caudal, presiones estática, de velocidad y total, y velocidad del aire en la impulsión y la extracción.' },
     { fecha: '2026-11-23', titulo: 'Control de Sustancias Peligrosas · Parte 4 de 8: Ventilación general por dilución', youtube: 'zUOdBp1c3RI', descripcion: 'Caudal de dilución para proteger la salud, mezclas de contaminantes, prevención de incendios y explosiones, renovaciones por hora y cinco ejemplos resueltos.' },
     { fecha: '2026-11-30', titulo: 'Control de Sustancias Peligrosas · Parte 5 de 8: Ventilación local exhaustiva – campanas', youtube: 'qrfzBLCMaLM', descripcion: 'Tipos de campanas, velocidad de captura, ubicación de la campana, cerramientos y pérdidas en la entrada.' },
+    { fecha: '2026-12-07', titulo: 'Control de Sustancias Peligrosas · Parte 6 de 8: Conductos y pérdidas de presión', youtube: 'HWhvrJ-dAMU', descripcion: 'Velocidad de transporte, presión de velocidad, pérdidas por fricción en los conductos y pérdidas en accesorios.' },
     // { fecha: '2026-10-15', titulo: 'Cómo usar VaporRisk V3', youtube: 'XXXXXXXXXXX', descripcion: 'Recorrido por la herramienta con un caso real.' },
   ],
 
